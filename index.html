@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>아오나시 공방</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans KR", sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(90deg, #0ea5e9, #3b82f6);
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+    }
+
+    header small {
+      display: block;
+      margin-top: 1rem;
+      font-size: 1rem;
+      color: rgba(255, 255, 255, 0.8);
+      font-weight: 400;
+      font-style: italic;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1rem;
+      color: #38bdf8;
+    }
+
+    /* 카드 스타일 */
+    .cards {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .card {
+      background: #1e293b;
+      border-radius: 1rem;
+      padding: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.2rem;
+      color: #fbbf24;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    /* 프로젝트 리스트 스타일 */
+    section ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    section ul li {
+      background: #1e293b;
+      margin-bottom: 0.8rem;
+      padding: 0.8rem 1rem;
+      border-radius: 0.8rem;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    section ul li:hover {
+      transform: translateY(-2px);
+    }
+
+    section ul li a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aonasi (아오나시)</h1>
+  <p>코딩 · 마인크래프트 서버 & 모드 · VRChat 아바타 제작</p>
+  <small>게임과 창작을 잇는 메이커</small>
+</header>
+
+<main>
+  <section>
+    <h2>스킬셋</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>💻 코딩</h3>
+        <p>웹, 파이썬, 자동화 등 다양한 코딩을 다룹니다.</p>
+      </div>
+      <div class="card">
+        <h3>🖥️ 마인크래프트 서버</h3>
+        <p>Skript와 플러그인을 활용해 서버 시스템을 제작하고 운영합니다.</p>
+      </div>
+      <div class="card">
+        <h3>🔧 마인크래프트 모드</h3>
+        <p>모드팩 구성, 번역, 커스텀 모드 제작을 할 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>🎭 VRChat 아바타 제작</h3>
+        <p>Unity를 사용해 아바타를 모델링하고 커스터마이징합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>대표 작품</h2>
+    <ul>
+      <li>💻 코딩: <a href="project-coding.html">나의 HTML 사이트</a></li>
+      <li>🖥️ 마인크래프트 서버: <a href="project-mcserver.html">상점 & 경제 GUI 시스템 개발</a></li>
+      <li>🔧 마인크래프트 모드: <a href="project-mcmod.html">모드팩 번역 및 커스텀 구성</a></li>
+      <li>🎭 VRChat 아바타: <a href="project-vrc.html">커스텀 아바타 리깅 & 최적화</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>연락 및 연결</h2>
+    <p>📧 이메일: aonasi0919@gmail.com</p>
+    <p>💬 디스코드: _aonasi</p>
+  </section>
+</main>
+
+<footer>
+  ⓒ 2025 by 『AONASI』
+</footer>
+
+</body>
+</html>
